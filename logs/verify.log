@@ -1,0 +1,16 @@
+PASS cyclic: 7 distinct triples
+PASS cyclic: max subset ratio == 1
+PASS cyclic: not 2-colourable
+PASS cyclic: each pair in exactly one line
+PASS vectors_F2_3: 7 distinct triples
+PASS vectors_F2_3: max subset ratio == 1
+PASS vectors_F2_3: not 2-colourable
+PASS vectors_F2_3: each pair in exactly one line
+PASS census: C(35,7) families checked
+PASS census: extremal count == 30 (labelled Fano planes)
+PASS control: Fano minus one line is 2-colourable
+PASS control: single triple is 2-colourable
+PASS control: empty family is 2-colourable
+PASS control: tampered edge list detected (colourable or ratio != 1 or pairs repeat)
+PASS control: at X=V count == |X| (strict inequality fails for c=1, holds for c>1)
+VERIFY PASS

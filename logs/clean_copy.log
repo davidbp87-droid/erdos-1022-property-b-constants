@@ -1,0 +1,133 @@
+{
+  "census_n7": {
+    "extremal_non_2colourable": 30,
+    "families_checked": 6724520,
+    "ratio_le_1": 6162350
+  },
+  "claim": {
+    "c_3": "1",
+    "lower_bound": "c_t >= 1 for all t (Seymour 1974, classical; cited, not reproved)",
+    "upper_bound": "Fano plane: max subset ratio 1, not 2-colourable, so c_3 <= 1"
+  },
+  "cyclic": {
+    "argmax_subsets": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        0,
+        2,
+        6
+      ]
+    ],
+    "max_subset_ratio": "1",
+    "two_colourable": false
+  },
+  "vectors_F2_3": {
+    "argmax_subsets": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        4,
+        5
+      ]
+    ],
+    "max_subset_ratio": "1",
+    "two_colourable": false
+  }
+}
+PASS cyclic: 7 distinct triples
+PASS cyclic: max subset ratio == 1
+PASS cyclic: not 2-colourable
+PASS cyclic: each pair in exactly one line
+PASS vectors_F2_3: 7 distinct triples
+PASS vectors_F2_3: max subset ratio == 1
+PASS vectors_F2_3: not 2-colourable
+PASS vectors_F2_3: each pair in exactly one line
+PASS census: C(35,7) families checked
+PASS census: extremal count == 30 (labelled Fano planes)
+PASS control: Fano minus one line is 2-colourable
+PASS control: single triple is 2-colourable
+PASS control: empty family is 2-colourable
+PASS control: tampered edge list detected (colourable or ratio != 1 or pairs repeat)
+PASS control: at X=V count == |X| (strict inequality fails for c=1, holds for c>1)
+VERIFY PASS
+RUN PASS
